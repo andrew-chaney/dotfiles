@@ -1,4 +1,5 @@
 tap "siderolabs/tap", trusted: true
+tap "d-kuro/tap", trusted: true
 
 # Dotfile Management
 brew "chezmoi"
@@ -8,6 +9,8 @@ brew "starship"
 brew "tmux"
 
 # Git
+brew "d-kuro/tap/gwq"
+brew "git-delta"
 brew "prek"
 
 # Tailscale

@@ -1,0 +1,14 @@
+# Worktrees live in a hidden folder so ~/workspace stays one-entry-per-repo:
+#   ~/workspace/<repo>                      main checkout
+#   ~/workspace/.worktrees/<repo>/<branch>  gwq worktrees
+[worktree]
+basedir = "~/workspace/.worktrees"
+auto_mkdir = true
+
+[naming]
+template = "{{.Repository}}/{{.Branch}}"
+sanitize_chars = { "/" = "-", ":" = "-" }
+
+[cd]
+launch_shell = false
+auto_cd_on_add = true

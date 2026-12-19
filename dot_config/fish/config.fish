@@ -1,5 +1,8 @@
 # Load OS-specific config (config-linux.fish / config-darwin.fish) if present
 set -l __os_config
+
+alias lg lazygit
+
 switch (uname)
     case Linux
         set __os_config (status dirname)/config-linux.fish
@@ -18,5 +21,10 @@ if status is-interactive
 
     if type -q starship
         starship init fish | source
+    end
+
+    # Completions + shell integration (lets `gwq cd` / `gwq add` cd in this shell)
+    if type -q gwq
+        gwq completion fish | source
     end
 end
