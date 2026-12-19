@@ -1,0 +1,11 @@
+[tools]
+node = "lts"
+ghq = "latest"
+pnpm = "latest"
+prek = "latest"
+python = "latest"
+rust = "latest"
+uv = "latest"
+
+[settings]
+idiomatic_version_file_enable_tools = ["node"]

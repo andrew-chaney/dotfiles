@@ -1,0 +1,20 @@
+# ~/.profile: read by bash and sh login shells.
+# The login shell is fish, which does not read this file: the desktop session
+# and terminals get PATH from ~/.config/fish/config.fish instead.
+
+# User binaries
+if [ -d "$HOME/bin" ]; then
+    PATH="$HOME/bin:$PATH"
+fi
+if [ -d "$HOME/.local/bin" ]; then
+    PATH="$HOME/.local/bin:$PATH"
+fi
+
+# mise shims: lets scripts and git hooks find mise-managed tools
+PATH="$HOME/.local/share/mise/shims:$PATH"
+export PATH
+
+# Interactive bash settings
+if [ -n "$BASH_VERSION" ] && [ -f "$HOME/.bashrc" ]; then
+    . "$HOME/.bashrc"
+fi

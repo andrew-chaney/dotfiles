@@ -10,8 +10,11 @@ brew "tmux"
 
 # Git
 brew "d-kuro/tap/gwq"
+brew "gh"
 brew "git-delta"
-brew "prek"
+
+# Package Managers
+brew "mise"
 
 # Tailscale
 brew "tailscale"
@@ -28,12 +31,6 @@ brew "sops"
 
 # IAC
 brew "opentofu"
-
-# Python
-brew "uv"
-
-# JavaScript
-brew "npm"
 
 # Developer Niceties
 brew "btop"
