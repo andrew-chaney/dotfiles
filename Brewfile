@@ -1,3 +1,4 @@
+# Taps
 tap "siderolabs/tap", trusted: true
 tap "d-kuro/tap", trusted: true
 
@@ -39,6 +40,7 @@ brew "fastfetch"
 brew "fzf"
 brew "jq"
 brew "lazygit"
+brew "lefthook"
 brew "ripgrep"
 brew "tree"
 brew "yamllint"
