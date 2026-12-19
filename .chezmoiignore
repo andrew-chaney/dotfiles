@@ -1,0 +1,4 @@
+# Package lists: read from the source dir by run_onchange_ scripts, not deployed to ~
+Brewfile
+Brewfile.lock.json
+apt-packages.txt
