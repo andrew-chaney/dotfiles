@@ -45,4 +45,6 @@ brew "yamllint"
 brew "yq"
 
 # Editors
+brew "neovim"
+brew "tree-sitter-cli"
 cask "obsidian"
