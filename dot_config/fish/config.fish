@@ -11,5 +11,12 @@ if test -n "$__os_config"; and test -f $__os_config
 end
 
 if status is-interactive
-    # Commands to run in interactive sessions can go here
+    # Load Ghostty shell integration explicitly so nested shells get it too
+    if set -q GHOSTTY_RESOURCES_DIR
+        source "$GHOSTTY_RESOURCES_DIR/shell-integration/fish/vendor_conf.d/ghostty-shell-integration.fish"
+    end
+
+    if type -q starship
+        starship init fish | source
+    end
 end
