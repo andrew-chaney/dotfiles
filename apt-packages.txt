@@ -1,1 +1,8 @@
+# Basics
 build-essential
+
+# Shell
+fish
+
+# Terminal
+ghostty

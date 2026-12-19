@@ -1,0 +1,10 @@
+{{- if and (eq .chezmoi.os "linux") (eq .chezmoi.osRelease.id "pop") -}}
+{{- $aptPackages := joinPath .chezmoi.sourceDir "apt-packages.txt" -}}
+#!/bin/sh
+# apt-packages.txt hash: {{ include "apt-packages.txt" | sha256sum }}
+
+set -e
+
+sudo apt update
+sed 's/#.*//; /^[[:space:]]*$/d' "{{ $aptPackages }}" | xargs -r sudo apt install -y
+{{- end -}}
