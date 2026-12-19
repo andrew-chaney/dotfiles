@@ -48,3 +48,6 @@ brew "yq"
 brew "neovim"
 brew "tree-sitter-cli"
 cask "obsidian"
+
+# Agents
+brew "herdr"
