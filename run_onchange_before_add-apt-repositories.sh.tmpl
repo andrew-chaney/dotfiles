@@ -1,0 +1,17 @@
+{{- if and (eq .chezmoi.os "linux") (eq .chezmoi.osRelease.id "pop") -}}
+#!/bin/sh
+# Adds third-party apt repositories needed by apt-packages.txt.
+# Runs before run_onchange_install-apt-packages.sh, which does the apt update + install.
+# Edit this file to add more repositories; chezmoi re-runs it when its contents change.
+
+set -e
+
+add_ppa() {
+	if ! grep -rqs "$1" /etc/apt/sources.list /etc/apt/sources.list.d/; then
+		sudo add-apt-repository -y -n "ppa:$1"
+	fi
+}
+
+# Ghostty (unofficial Ubuntu build; Ubuntu only ships it from 26.04)
+add_ppa mkasberg/ghostty-ubuntu
+{{- end -}}
