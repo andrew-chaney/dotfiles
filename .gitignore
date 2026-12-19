@@ -1,0 +1,8 @@
+# Nvim
+configs/nvim/lua/andrew-chaney/plugins/local.lua
+configs/nvim/nvim-pack-lock.json
+
+# Homebrew
+Brewfile.lock.json
+
+tmp
