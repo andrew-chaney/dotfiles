@@ -1,5 +1,48 @@
+tap "siderolabs/tap", trusted: true
+
 # Dotfile Management
 brew "chezmoi"
 
+# Terminal
+brew "starship"
+brew "tmux"
+
 # Git
 brew "prek"
+
+# Tailscale
+brew "tailscale"
+
+# Kubernetes
+brew "helm"
+brew "k9s"
+brew "kubectl"
+brew "siderolabs/tap/sidero-tools"
+
+# SOPS
+brew "age"
+brew "sops"
+
+# IAC
+brew "opentofu"
+
+# Python
+brew "uv"
+
+# JavaScript
+brew "npm"
+
+# Developer Niceties
+brew "btop"
+brew "direnv"
+brew "fastfetch"
+brew "fzf"
+brew "jq"
+brew "lazygit"
+brew "ripgrep"
+brew "tree"
+brew "yamllint"
+brew "yq"
+
+# Editors
+cask "obsidian"
