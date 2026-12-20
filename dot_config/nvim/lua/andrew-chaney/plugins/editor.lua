@@ -110,12 +110,10 @@ require("conform").setup({
 		lua = { "stylua" },
 		sh = { "shfmt" },
 		fish = { "fish_indent" },
+		["_"] = { "trim_whitespace", "trim_newlines", lsp_format = "first" },
 	},
 	formatters = {
 		oxfmt = {
-			-- Treat oxfmt as available only when the project has an oxfmt config
-			-- (.oxfmtrc.json / .oxfmtrc.jsonc). Without it, oxfmt is skipped and the
-			-- formatter list falls back to prettier.
 			require_cwd = true,
 		},
 	},
@@ -123,10 +121,7 @@ require("conform").setup({
 		if vim.b[bufnr].disable_autoformat then
 			return
 		end
-		return {
-			timeout_ms = 500,
-			lsp_fallback = true,
-		}
+		return { timeout_ms = 500 }
 	end,
 })
 
