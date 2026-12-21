@@ -35,7 +35,6 @@ brew "opentofu"
 
 # Developer Niceties
 brew "btop"
-brew "direnv"
 brew "fastfetch"
 brew "fzf"
 brew "jq"
