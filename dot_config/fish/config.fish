@@ -13,6 +13,10 @@ end
 # User binaries
 fish_add_path -g $HOME/.local/bin
 
+# Default editor
+set -gx EDITOR nvim
+set -gx VISUAL nvim
+
 # Aliases
 alias lg lazygit
 
