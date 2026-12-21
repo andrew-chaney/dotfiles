@@ -1,0 +1,5 @@
+onboarding = false
+
+[keys]
+# ctrl+b is reserved for tmux
+prefix = "ctrl+space"
