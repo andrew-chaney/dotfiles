@@ -17,6 +17,7 @@ require("mason-tool-installer").setup({
 		"copilot-language-server",
 		"rust-analyzer",
 		"ty",
+		"ruff",
 	},
 	auto_update = false,
 	run_on_start = true,

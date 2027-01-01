@@ -108,6 +108,7 @@ require("conform").setup({
 		scss = oxfmtFormatter,
 		["markdown.mdx"] = oxfmtFormatter,
 		lua = { "stylua" },
+		python = { "ruff_format" },
 		sh = { "shfmt" },
 		fish = { "fish_indent" },
 		["_"] = { "trim_whitespace", "trim_newlines", lsp_format = "first" },
