@@ -174,6 +174,8 @@ require("codediff").setup({
 	},
 })
 
+require("diffbandit").setup()
+
 vim.diagnostic.config({
 	underline = true,
 	update_in_insert = false,

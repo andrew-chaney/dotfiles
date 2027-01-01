@@ -264,6 +264,11 @@ map({
 	},
 })
 
+-- DiffBandit
+map({
+	{ ";d", "<cmd>DiffBandit git<cr>", desc = "DiffBandit (git changes)" },
+})
+
 -- CodeDiff
 map({
 	{ "<leader>dv", "<cmd>CodeDiff<cr>", desc = "Toggle CodeDiff" },

@@ -1,6 +1,7 @@
 # Taps
-tap "siderolabs/tap", trusted: true
+tap "coreykaylor/tap", trusted: true
 tap "d-kuro/tap", trusted: true
+tap "siderolabs/tap", trusted: true
 
 # Dotfile Management
 brew "chezmoi"
@@ -35,6 +36,7 @@ brew "opentofu"
 
 # Developer Niceties
 brew "btop"
+brew "diffbandit"
 brew "fastfetch"
 brew "fzf"
 brew "jq"
